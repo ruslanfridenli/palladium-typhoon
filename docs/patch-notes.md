@@ -6,3 +6,4 @@
 - patch 5 — palladium typhoon — unit forge
 - patch 6 — palladium typhoon — unit forge
 - patch 7 — palladium typhoon — unit forge
+- patch 8 — palladium typhoon — unit forge
