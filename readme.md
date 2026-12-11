@@ -1,6 +1,6 @@
-# Palladium Typhoon — Unit Forge
+# palladium typhoon — unit forge
 
-A universal unit converter (length focus) running Python in the browser via Pyodide. 8 categories, instant results, zero backend.
+a universal unit converter (length focus) running python in the browser via pyodide. 8 categories, instant results, zero backend.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A universal unit converter (length focus) running Python in the browser via Pyod
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20python%20(pyodide)-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/palladium-typhoon/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/palladium-typhoon/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,15 +22,15 @@ A universal unit converter (length focus) running Python in the browser via Pyod
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Python-powered conversions via Pyodide (WebAssembly)
+- python-powered conversions via pyodide (webassembly)
 - 8 unit categories: length, weight, data, time, temperature, volume, speed, pressure
-- Live formula readout
-- Fully client-side — nothing leaves your browser
-- English/German interface
+- live formula readout
+- fully client-side — nothing leaves your browser
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/palladium-typhoon.git
@@ -39,25 +39,25 @@ cd palladium-typhoon
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Palladium Typhoon — Unit Forge
+### palladium typhoon — unit forge
 
-Ein universeller Einheitenumrechner (length-Fokus), der Python im Browser via Pyodide ausführt. 8 Kategorien, sofortige Ergebnisse, kein Backend.
+ein universeller einheitenumrechner (length-fokus), der python im browser via pyodide ausführt. 8 kategorien, sofortige ergebnisse, kein backend.
 
-### Funktionen
+### funktionen
 
-- Python-Umrechnungen via Pyodide (WebAssembly)
-- 8 Kategorien: Länge, Gewicht, Daten, Zeit, Temperatur, Volumen, Geschwindigkeit, Druck
-- Live-Formelanzeige
-- Vollständig clientseitig — nichts verlässt deinen Browser
-- Englische/deutsche Oberfläche
+- python-umrechnungen via pyodide (webassembly)
+- 8 kategorien: länge, gewicht, daten, zeit, temperatur, volumen, geschwindigkeit, druck
+- live-formelanzeige
+- vollständig clientseitig — nichts verlässt deinen browser
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/palladium-typhoon.git
@@ -65,18 +65,14 @@ cd palladium-typhoon
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
